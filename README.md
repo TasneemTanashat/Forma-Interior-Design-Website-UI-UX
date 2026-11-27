@@ -17,8 +17,8 @@ Forma is a fictional interior design studio website designed using Figma. The pr
 UI/UX Design – Website
 
 ## Figma Links
-- [View Design](ADD_FIGMA_DESIGN_LINK)
-- [View Interactive Prototype](ADD_FIGMA_PROTOTYPE_LINK)
+- [View Design](https://www.figma.com/design/NTrRGofrUHmAqsgDjYx1Sd/Forma?node-id=0-1)
+- [View Interactive Prototype](https://www.figma.com/proto/NTrRGofrUHmAqsgDjYx1Sd/Forma?node-id=8-7&p=f&t=1ua3JQ4BjBkjaezi-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A7)
 
 ## Designed By
 Eng. Tasneem Tanashat
